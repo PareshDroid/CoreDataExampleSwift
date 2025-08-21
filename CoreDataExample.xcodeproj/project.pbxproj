@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		66E2BC5C2E56DBB600704B22 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 66E2BC5B2E56DBB600704B22 /* CoreData.framework */; };
+		66E2BC5F2E56DBF000704B22 /* Model.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 66E2BC5D2E56DBF000704B22 /* Model.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		66E2BC3C2E56DA5200704B22 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +32,8 @@
 		66E2BC2E2E56DA5000704B22 /* CoreDataExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CoreDataExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		66E2BC3B2E56DA5200704B22 /* CoreDataExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoreDataExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		66E2BC452E56DA5200704B22 /* CoreDataExampleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoreDataExampleUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		66E2BC5B2E56DBB600704B22 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		66E2BC5E2E56DBF000704B22 /* Model.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Model.xcdatamodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +59,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66E2BC5C2E56DBB600704B22 /* CoreData.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,9 +83,11 @@
 		66E2BC252E56DA5000704B22 = {
 			isa = PBXGroup;
 			children = (
+				66E2BC5D2E56DBF000704B22 /* Model.xcdatamodeld */,
 				66E2BC302E56DA5000704B22 /* CoreDataExample */,
 				66E2BC3E2E56DA5200704B22 /* CoreDataExampleTests */,
 				66E2BC482E56DA5200704B22 /* CoreDataExampleUITests */,
+				66E2BC5A2E56DBB500704B22 /* Frameworks */,
 				66E2BC2F2E56DA5000704B22 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +100,14 @@
 				66E2BC452E56DA5200704B22 /* CoreDataExampleUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		66E2BC5A2E56DBB500704B22 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				66E2BC5B2E56DBB600704B22 /* CoreData.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +254,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				66E2BC5F2E56DBF000704B22 /* Model.xcdatamodeld in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -550,6 +569,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		66E2BC5D2E56DBF000704B22 /* Model.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				66E2BC5E2E56DBF000704B22 /* Model.xcdatamodel */,
+			);
+			currentVersion = 66E2BC5E2E56DBF000704B22 /* Model.xcdatamodel */;
+			path = Model.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 66E2BC262E56DA5000704B22 /* Project object */;
 }

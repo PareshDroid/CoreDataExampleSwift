@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct CoreDataExampleApp: App {
+    
+    let persistenceController = PersistenceController.shared
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UserListView().environment(\.managedObjectContext, persistenceController.container.viewContext)
         }
     }
 }
